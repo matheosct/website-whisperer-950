@@ -48,6 +48,8 @@ export const skills: Skill[] = [
   { name: "SQL" },
   { name: "ChatGPT" },
   { name: "Lovable" },
+  { name: "V0" },
+  { name: "Antigravity" },
 ];
 
 

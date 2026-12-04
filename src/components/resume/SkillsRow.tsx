@@ -3,10 +3,12 @@ import {
   CodeXml,
   Database,
   Figma,
+  Feather,
   Image,
   Layers,
   PenTool,
   Sparkles,
+  Triangle,
 } from "lucide-react";
 
 import { skills } from "@/lib/resume-data";
@@ -20,6 +22,8 @@ const icons: Record<string, typeof Figma> = {
   SQL: Database,
   ChatGPT: Bot,
   Lovable: Sparkles,
+  V0: Triangle,
+  Antigravity: Feather,
 };
 
 
