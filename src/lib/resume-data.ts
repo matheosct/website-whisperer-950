@@ -1,5 +1,6 @@
 import boardImage from "@/assets/roda-da-fortuna-config.png.asset.json";
 import matchImage from "@/assets/roda-da-fortuna-partida.png.asset.json";
+import revealImage from "@/assets/jogo-de-revelacao-selecao.png.asset.json";
 
 export type Skill = { name: string };
 
@@ -88,6 +89,34 @@ export const projects: Project[] = [
         type: "text",
         content:
           "Os pontos mais delicados foram coordenar o estado e as regras entre jogadores e rodadas, sincronizar o resultado visual da roleta com o segmento selecionado e organizar os controles para diferentes tamanhos de tela. Também foi necessário ajustar a estrutura JSX e alinhar tipos compartilhados entre componentes; após essas correções, a verificação TypeScript concluiu sem erros.",
+      },
+    ],
+  },
+  {
+    title: "Jogo de Revelação",
+    category: "Web App · Jogo visual",
+    image: revealImage.url,
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    summary:
+      "Jogo de adivinhação visual: a pessoa envia uma ou mais imagens JPG e tenta descobrir o que mostram à medida que partes de uma grade 4×4 são reveladas.",
+    blocks: [
+      { type: "heading", content: "Ideia e concepção" },
+      {
+        type: "text",
+        content:
+          "O site é um jogo de adivinhação visual: a pessoa envia uma ou mais imagens JPG e tenta descobrir o que mostram à medida que partes de uma grade 4×4 são reveladas. A experiência começa com uma tela de seleção de imagens e segue para uma área de jogo com controles para revelar uma parte aleatória, mostrar a solução completa ou avançar para a próxima imagem.",
+      },
+      { type: "heading", content: "Estrutura de desenvolvimento" },
+      {
+        type: "text",
+        content:
+          "Foi desenvolvido como uma aplicação React com Next.js App Router. A página principal controla a seleção em lote e a navegação entre as imagens; componentes separados cuidam do upload e do tabuleiro. O tabuleiro mantém o estado das peças reveladas e exibe cada trecho da imagem alinhado à posição correspondente na grade. A interface usa Tailwind CSS e componentes shadcn/ui, com ícones Lucide e tokens de cor para manter a identidade visual consistente.",
+      },
+      { type: "heading", content: "Principais desafios" },
+      {
+        type: "text",
+        content:
+          "Os desafios centrais foram gerir uma sequência de imagens sem perder o estado esperado do jogo, revelar peças aleatórias sem repetições e mapear corretamente os 16 recortes para a imagem original. Também foi importante preservar a proporção da imagem sem distorção, garantir que a solução revele o tabuleiro inteiro sem cobri-lo com elementos flutuantes e manter a grade contínua, sem espaços nem cantos arredondados.",
       },
     ],
   },
