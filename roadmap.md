@@ -1,0 +1,5 @@
+# Roadmap
+
+- [x] Add V0 and Antigravity skill pills with icons
+- [x] Replace pós-graduação entry with Tecnólogo em Análise e Desenvolvimento de Sistemas (Instituto Infnet, 2026 — Hoje)
+- [x] Verify build/typecheck is green after the framework package update

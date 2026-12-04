@@ -171,9 +171,9 @@ export const projects: Project[] = [
 
 export const education: TimelineEntry[] = [
   {
-    period: "2025 — Hoje",
-    title: "Pós-Graduação em Análise de Dados e Inteligência Artificial",
-    org: "Faculdade IBMR",
+    period: "2026 — Hoje",
+    title: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+    org: "Instituto Infnet",
   },
   {
     period: "2014 — 2019",
