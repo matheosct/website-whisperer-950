@@ -1,6 +1,9 @@
 import boardImage from "@/assets/roda-da-fortuna-config.png.asset.json";
 import matchImage from "@/assets/roda-da-fortuna-partida.png.asset.json";
 import revealImage from "@/assets/jogo-de-revelacao-selecao.png.asset.json";
+import sissGeoRegistrosImage from "@/assets/dashboard-siss-geo-registros.png.asset.json";
+import sissGeoColaboradoresImage from "@/assets/dashboard-siss-geo-colaboradores.png.asset.json";
+import sissGeoInsightsImage from "@/assets/dashboard-siss-geo-insights.png.asset.json";
 
 export type Skill = { name: string };
 
@@ -117,6 +120,76 @@ export const projects: Project[] = [
         type: "text",
         content:
           "Os desafios centrais foram gerir uma sequência de imagens sem perder o estado esperado do jogo, revelar peças aleatórias sem repetições e mapear corretamente os 16 recortes para a imagem original. Também foi importante preservar a proporção da imagem sem distorção, garantir que a solução revele o tabuleiro inteiro sem cobri-lo com elementos flutuantes e manter a grade contínua, sem espaços nem cantos arredondados.",
+      },
+    ],
+  },
+  {
+    title: "Dashboard SISS-Geo",
+    category: "Dashboard · Ciência cidadã",
+    image: sissGeoRegistrosImage.url,
+    tags: ["TypeScript", "CSV", "Dashboards", "UX de dados", "IA"],
+    summary:
+      "Painel de inteligência ambiental que transforma dados de ciência cidadã sobre fauna silvestre em registros, análises de colaboradores, insights e previsões.",
+    blocks: [
+      { type: "heading", content: "Concepção da ideia" },
+      {
+        type: "text",
+        content:
+          "O SISS-Geo reunia milhares de dados de ciência cidadã sobre fauna silvestre, mas essas informações viviam dispersas em planilhas CSV estáticas, sem correlação direta entre os voluntários e as observações de campo.",
+      },
+      {
+        type: "text",
+        content:
+          "A proposta central foi criar um painel de inteligência ambiental estruturado em camadas progressivas de decisão: Registros (Operação), para entender o que está acontecendo agora — volume, espécies e locais; Colaboradores (Pessoas), para identificar quem está gerando os dados — cidadãos, especialistas e distribuição geográfica; Insights (Correlações), para compreender por que os padrões acontecem — qualidade do dado versus formação, retenção temporal, sazonalidade e funil; e Robots (Previsão e IA), para indicar o que vai acontecer ou onde agir — projeção para 7 dias, similaridade ecológica entre estados e detecção estatística de anomalias.",
+      },
+      { type: "heading", content: "Estrutura de desenvolvimento" },
+      {
+        type: "text",
+        content:
+          "A arquitetura modular de dados começa pela ingestão e tratamento em src/lib, com parsers robustos para lidar com codificações variadas, como ISO-8859-1, e delimitadores como ponto e vírgula, além da normalização de estados (UFs) e do cálculo de métricas em memória.",
+      },
+      {
+        type: "text",
+        content:
+          "Na camada de estado, hooks reativos em src/hooks, como useRegistros e useColaboradores, alimentam todo o ecossistema com dados desacoplados da interface visual. A apresentação em src/components e src/pages usa componentes dedicados com foco em densidade de informação: tabelas com larguras travadas, mapas coropléticos, heatmaps e cards analíticos.",
+      },
+      {
+        type: "text",
+        content:
+          "A transparência algorítmica foi tratada como parte da UX de dados: cada métrica avançada — Índice de Shannon-Wiener, Similaridade Cosseno, Regressão Linear e IQR — conta com tooltips explicativos acessíveis diretamente no card, desmistificando o cálculo para o gestor sem formação matemática.",
+      },
+      {
+        type: "image",
+        src: sissGeoColaboradoresImage.url,
+        alt: "Visão de colaboradores do Dashboard SISS-Geo, com indicadores regionais e tabela analítica",
+        caption: "Colaboradores: distribuição por região e tabela analítica com filtros.",
+      },
+      { type: "heading", content: "Principais desafios" },
+      {
+        type: "text",
+        content:
+          "A higienização e a interoperabilidade dos CSVs exigiram validação sanitária antes de qualquer cálculo estatístico. Diferenças de formato, colunas ausentes e campos corrompidos precisavam ser tratados para evitar distorções nos painéis.",
+      },
+      {
+        type: "text",
+        content:
+          "Correlacionar bases distintas foi outro desafio: conectar os registros de campo ao perfil de colaboradores sem um banco relacional persistente exigiu cruzamentos relacionais otimizados em JavaScript e TypeScript no próprio cliente.",
+      },
+      {
+        type: "text",
+        content:
+          "Também foi preciso equilibrar rigor estatístico e usabilidade. Na detecção de anomalias por IQR, por exemplo, a calibração focou no limite inferior (Q1), pois, no monitoramento biológico, a ausência ou queda drástica de um animal é o verdadeiro alerta crítico de conservação, enquanto picos superiores costumam refletir mutirões ou engajamento pontual.",
+      },
+      {
+        type: "text",
+        content:
+          "No design das tabelas analíticas, a ordenação alfabética comum em múltiplas colunas foi substituída por filtros multisseletivos com larguras fixas, permitindo cruzamentos rápidos sem desalinhar a leitura do usuário.",
+      },
+      {
+        type: "image",
+        src: sissGeoInsightsImage.url,
+        alt: "Visão de insights do Dashboard SISS-Geo, com clusterização de usuários e diversidade de espécies por região",
+        caption: "Insights: perfis de usuários ativos e diversidade de espécies por região.",
       },
     ],
   },
