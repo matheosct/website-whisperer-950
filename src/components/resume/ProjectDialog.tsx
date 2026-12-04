@@ -52,7 +52,14 @@ export function ProjectDialog({ project, onOpenChange }: ProjectDialogProps) {
 
             <div className="space-y-4">
               {project.blocks.map((block, index) =>
-                block.type === "text" ? (
+                block.type === "heading" ? (
+                  <h3
+                    key={index}
+                    className="pt-2 font-mono text-label font-medium tracking-[0.14em] uppercase text-foreground"
+                  >
+                    {block.content}
+                  </h3>
+                ) : block.type === "text" ? (
                   <p key={index} className="text-body text-muted-foreground">
                     {block.content}
                   </p>
