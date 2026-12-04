@@ -65,6 +65,7 @@ export const projects: Project[] = [
     title: "Roda da Fortuna",
     category: "Web App · Jogo multiplayer",
     image: boardImage.url,
+    href: "https://roda-fortuna.vercel.app/",
     tags: ["Next.js", "React", "TypeScript", "Canvas", "Multiplayer"],
     summary:
       "Adaptação multiplayer do jogo Roda da Fortuna: os participantes giram uma roleta de pontuação, escolhem letras para revelar uma palavra ou frase e podem tentar resolver o enigma.",
@@ -99,6 +100,7 @@ export const projects: Project[] = [
     title: "Jogo de Revelação",
     category: "Web App · Jogo visual",
     image: revealImage.url,
+    href: "https://jogo-imagem-revelacao.vercel.app/",
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     summary:
       "Jogo de adivinhação visual: a pessoa envia uma ou mais imagens JPG e tenta descobrir o que mostram à medida que partes de uma grade 4×4 são reveladas.",
@@ -127,6 +129,7 @@ export const projects: Project[] = [
     title: "Dashboard SISS-Geo",
     category: "Dashboard · Ciência cidadã",
     image: sissGeoRegistrosImage.url,
+    href: "https://sissgeo-dashboard.vercel.app/",
     tags: ["TypeScript", "CSV", "Dashboards", "UX de dados", "IA"],
     summary:
       "Painel de inteligência ambiental que transforma dados de ciência cidadã sobre fauna silvestre em registros, análises de colaboradores, insights e previsões.",

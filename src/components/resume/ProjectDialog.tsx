@@ -1,3 +1,6 @@
+import { ExternalLink } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
 import {
   Dialog,
   DialogContent,
@@ -40,6 +43,15 @@ export function ProjectDialog({ project, onOpenChange }: ProjectDialogProps) {
                 </span>
               ))}
             </div>
+
+            {project.href ? (
+              <Button asChild variant="outline" size="sm" className="w-full sm:w-auto">
+                <a href={project.href} target="_blank" rel="noopener noreferrer">
+                  Acessar projeto
+                  <ExternalLink />
+                </a>
+              </Button>
+            ) : null}
 
             <div className="overflow-hidden rounded-md border border-border">
               <img

@@ -8,6 +8,8 @@ export function ProjectsCarousel() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [selected, setSelected] = useState<Project | null>(null);
   const single = projects.length === 1;
+  // Ordem invertida no carrossel: o mais recente aparece primeiro.
+  const ordered = [...projects].reverse();
 
   const scrollBy = (direction: 1 | -1) => {
     const track = trackRef.current;
@@ -45,7 +47,7 @@ export function ProjectsCarousel() {
         ref={trackRef}
         className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2"
       >
-        {projects.map((project) => (
+        {ordered.map((project) => (
           <article
             key={project.title}
             className={
